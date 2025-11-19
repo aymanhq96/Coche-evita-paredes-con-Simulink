@@ -119,7 +119,7 @@ https://github.com/user-attachments/assets/086fa797-91b4-44a7-9430-768504c9dee4
 
 ![image](https://github.com/user-attachments/assets/05fe2b27-c20d-4113-bc0f-3df2ef54fc8c)
 
-# I4) El modelo cinemático no utiliza el producto matricial explicado en clase en las trasparencias y/o no aparece el parámetro de distancia entre ruedas como variable definida en los callbacks
+# I4) El modelo cinemático usando el  producto matricial explicado en clase
 
 ![image](https://github.com/user-attachments/assets/3632b3d0-f3aa-47ed-bc64-1a32daf4b30c)
 
